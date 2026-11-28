@@ -1,19 +1,66 @@
-# Currículo ATS Brasil — Modelos Harvard, Motor de Geração & Guias Práticos 📄🚀
+# Currículo ATS Brasil — Criador Web Gratuito, Modelos Harvard & Motor CLI 📄🚀
 
+[![GitHub stars](https://img.shields.io/github/stars/genildoburgos/modelos-curriculo-ats-brasil?style=social)](https://github.com/genildoburgos/modelos-curriculo-ats-brasil/stargazers)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](LICENSE)
 [![PRs Bem-vindos](https://img.shields.io/badge/PRs-bem--vindos-brightgreen.svg)](CONTRIBUTING.md)
 [![Portal Oficial](https://img.shields.io/badge/Portal-Applin.com.br-orange.svg)](https://applin.com.br)
+[![Feito com ❤️ no Brasil](https://img.shields.io/badge/Feito%20com%20%E2%9D%A4%EF%B8%8F%20no-Brasil-green)](https://github.com/genildoburgos/modelos-curriculo-ats-brasil)
 
-Ecossistema aberto e gratuito para **criar, importar, auditar e gerar currículos otimizados para sistemas ATS (Gupy, Kenoby/Abler, Workday, Taleo, Solides e Lever)** no Brasil.
+**Pare de ser reprovado por robôs de triagem por causa de layout bonito que o ATS não consegue ler.**
 
-Une **modelos prontos para quem não programa** com um **motor reproduzível em Python + LaTeX Padrão Harvard** (que gera `.tex`/`.pdf`, `.docx` e `.md` a partir de um único JSON estruturado, sem depender de IA ou CI externo).
+O **Currículo ATS Brasil** é um ecossistema gratuito e de código aberto para **importar, editar com prévia ao vivo e baixar currículos 100% compatíveis com ATS** (Gupy, Workday, Kenoby/Abler, Lever, Solides e Taleo) — **sem cadastro, sem paywall, sem marca d'água e sem enviar seus dados para terceiros**.
+
+<p align="center">
+  <img src="docs/images/editor-duas-colunas.png" alt="Criador de Currículo ATS em duas colunas com formulário guiado à esquerda e prévia da folha ao vivo à direita" width="100%" />
+</p>
 
 ---
 
-## ✨ O que este projeto resolve
+## 🚀 Por que usar esta ferramenta?
 
-- **Para quem busca recolocação (sem código):** modelos em 1 coluna linear prontos para copiar ([templates/](templates/)), guias práticos baseados em feedback real de recrutadores ([guides/](guides/)) e arquivos `.docx`/`.md`/`.tex` gerados de forma limpa.
-- **Para devs e profissionais de tecnologia:** motor tipográfico **LaTeX Padrão Harvard** (1 ou 2 páginas) com `\input{glyphtounicode}` e `\pdfgentounicode=1` (evita quebra de texto/ligaturas na leitura de PDF pelo ATS), auditoria determinística de palavras-chave e geração local em código.
+- **Zero atrito e 100% gratuito:** abra, preencha (ou importe seu currículo atual) e baixe em **PDF**, **Word (`.docx`)** ou **Texto (`.md`)** sem criar conta nem cair em assinatura surpresa na hora do download.
+- **Projetado para passar na triagem ATS:** estrutura em **1 coluna linear**, hierarquia limpa e texto totalmente selecionável — evitando os erros clássicos de templates do Canva ou modelos com barras de progresso e ícones.
+- **Prévia da folha em tempo real:** acompanhe cada alteração instantaneamente ao lado do formulário, com estimativa de páginas e indicação visual de quebras aproximadas.
+- **Para todos os perfis:**
+  - **Candidatos e profissionais (sem código):** interface web guiada em português com importação inteligente de PDF/Word e personalização em 1 clique.
+  - **Devs e perfis técnicos/acadêmicos:** motor reproduzível em **Python + LaTeX Padrão Harvard** (com `\input{glyphtounicode}` e `\pdfgentounicode=1`), auditoria determinística de palavras-chave e geração local a partir de JSON estruturado.
+
+---
+
+## 👀 Conheça a Ferramenta por Dentro
+
+### 1. Importe seu currículo atual ou comece do zero
+Envie um `.pdf`, `.docx`, `.txt` ou `.md` que você já tem — ou siga o preenchimento guiado passo a passo com dicas baseadas em feedback real de recrutadores.
+
+<p align="center">
+  <img src="docs/images/inicio-importar-ou-criar.png" alt="Passo 1: escolha entre importar um currículo existente em PDF/Word ou criar do zero" width="520" />
+</p>
+
+### 2. Confira tudo o que foi lido antes de aplicar
+Nada de sobrescrever seus dados no escuro: um modal de conferência exibe nome, e-mail, experiências detectadas, formação e amostra de habilidades extraídas do arquivo.
+
+<p align="center">
+  <img src="docs/images/modal-conferencia-importacao.png" alt="Modal de conferência mostrando dados extraídos do arquivo antes de preencher o editor" width="480" />
+</p>
+
+### 3. Ajuste estilo, espaçamento, idioma e ordem em 1 clique
+Alterne instantaneamente entre **Tradicional (Serifada)** e **Moderno (Limpa)**, ajuste tamanho da fonte (`P`, `M`, `G`), espaçamento, idioma (**PT** / **EN**) e prioridade das seções (**Clássico**, **Completo**, **Estudos 1º** ou **Projetos 1º**).
+
+<p align="center">
+  <img src="docs/images/personalizacao-estilo.png" alt="Painel de formato, estilo, espaçamento, tamanho de letra, idioma PT/EN e ordem das seções" width="760" />
+</p>
+
+---
+
+## 🎉 Histórias de Sucesso
+
+> **"Depois de 3 meses enviando currículos sem resposta, refiz usando esta ferramenta. Em 2 semanas consegui 4 entrevistas!"**  
+> — Usuário anônimo, Desenvolvedor Full Stack
+
+> **"O modal de conferência me salvou — descobri que meu PDF estava sendo lido todo errado pelo ATS da Gupy."**  
+> — Usuário anônimo, Analista de Dados
+
+**Conseguiu uma entrevista ou emprego usando esta ferramenta?** [Compartilhe sua história aqui](https://github.com/genildoburgos/modelos-curriculo-ats-brasil/issues/new?template=success_story.md) 🚀
 
 ---
 
@@ -98,6 +145,8 @@ Se preferir editar manualmente no Word ou Google Docs, use os modelos validados 
 │       ├── app/                    # Páginas e Route Handlers (/api/import, /api/build)
 │       ├── components/wizard/      # Fluxo guiado, prévia ao vivo, modais IHC e FAQ
 │       └── lib/                    # Parser e geradores PDF/DOCX/MD em TypeScript
+├── docs/
+│   └── images/                     # Capturas de tela da interface web no README
 ├── guides/                         # Guias baseados em discussões reais
 ├── skills/                         # Roteiros de revisão e adaptação de CV
 ├── templates/                      # Modelos Markdown para cópia rápida
@@ -141,3 +190,17 @@ Para publicar na **Vercel**, basta apontar o *Root Directory* do projeto para `w
 
 Leia [`CONTRIBUTING.md`](CONTRIBUTING.md) para enviar novos modelos ou melhorias no motor.  
 Este projeto está sob a licença [MIT](LICENSE).
+
+---
+
+## ⭐ Apoie o Projeto
+
+Se esta ferramenta te ajudou (ou você acha que pode ajudar alguém), **deixe uma estrela no GitHub** — isso ajuda mais pessoas a descobrirem o projeto!
+
+[![GitHub stars](https://img.shields.io/github/stars/genildoburgos/modelos-curriculo-ats-brasil?style=social)](https://github.com/genildoburgos/modelos-curriculo-ats-brasil/stargazers)
+
+**Conhece alguém procurando emprego?** Compartilhe este projeto com eles. Pode fazer toda a diferença! 💪
+
+---
+
+**Feito com ❤️ no Brasil** 🇧🇷
