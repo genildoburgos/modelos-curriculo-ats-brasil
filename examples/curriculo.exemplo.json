@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "template": "harvard-1page",
+    "language": "pt-BR",
+    "target_role": "Desenvolvedora Backend Júnior",
+    "target_keywords": ["Python", "FastAPI", "PostgreSQL", "Docker", "GitHub Actions"]
+  },
+  "basics": {
+    "name": "Mariana Silva Costa",
+    "headline": "Engenharia de Software | Backend, Automação & Dados",
+    "location": "Recife, PE",
+    "phone": "(81) 99999-0000",
+    "email": "mariana.costa@exemplo.com.br",
+    "linkedin": "linkedin.com/in/marianacosta-dev",
+    "github": "github.com/marianacosta-dev"
+  },
+  "summary": "Graduanda em Ciência da Computação com 2 anos de experiência prática em desenvolvimento backend, APIs REST e automação de pipelines de dados. Foco em código testável, redução de latência e integração contínua.",
+  "skills": [
+    {
+      "category": "Linguagens & Backend",
+      "items": ["Python", "FastAPI", "TypeScript", "Node.js", "SQL"]
+    },
+    {
+      "category": "Banco de Dados & Infra",
+      "items": ["PostgreSQL", "Redis", "Docker", "Linux", "GitHub Actions"]
+    },
+    {
+      "category": "Qualidade & Práticas",
+      "items": ["Pytest", "REST APIs", "CI/CD", "Observabilidade"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "FinOps Brasil Tecnologia",
+      "location": "Recife, PE (Remoto)",
+      "role": "Desenvolvedora Backend Júnior",
+      "start_date": "2025-03",
+      "end_date": "Atual",
+      "highlights": [
+        "Desenvolveu microsserviço de conciliação financeira em Python e FastAPI processando 40 mil eventos diários, reduzindo falhas de integração em 35%.",
+        "Otimizou consultas críticas em PostgreSQL com índices compostos e cache em Redis, diminuindo o tempo médio de resposta de 620ms para 140ms.",
+        "Automatizou a suíte de testes com Pytest e Docker no GitHub Actions, elevando a cobertura de testes de 42% para 84%."
+      ]
+    },
+    {
+      "company": "Laboratório de Sistemas Distribuídos (UFPE)",
+      "location": "Recife, PE",
+      "role": "Bolsista de Iniciação Tecnológica",
+      "start_date": "2024-02",
+      "end_date": "2025-02",
+      "tag": "Pesquisa & Extensão",
+      "highlights": [
+        "Construiu pipeline de ingestão de dados públicos em Python e SQL, substituindo planilhas manuais e economizando 12 horas semanais da equipe.",
+        "Documentou contratos de APIs REST em OpenAPI e padronizou ambientes locais com Docker."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Validador Aberto de Currículo ATS",
+      "stack": "Python, LaTeX, JSON Schema",
+      "url": "github.com/marianacosta-dev/validador-ats",
+      "year": "2026",
+      "highlights": [
+        "Criou parser determinístico e auditor de compatibilidade ATS para currículos em PDF e DOCX."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade Federal de Pernambuco (UFPE)",
+      "degree": "Bacharelado em Ciência da Computação",
+      "location": "Recife, PE",
+      "start_date": "2022-03",
+      "end_date": "2026-12 (Previsão)"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "year": "2025"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Inglês",
+      "level": "Avançado (leitura técnica e reuniões)"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "template": "transicao-carreira",
+    "language": "pt-BR",
+    "target_role": "Analista de Dados Júnior",
+    "target_keywords": ["Python", "SQL", "PostgreSQL", "Docker"]
+  },
+  "basics": {
+    "name": "Camila Rocha Azevedo",
+    "headline": "Transição de Carreira | Análise de Dados & Automação",
+    "location": "São Paulo, SP",
+    "phone": "(11) 97777-0000",
+    "email": "camila.azevedo@exemplo.com.br",
+    "linkedin": "linkedin.com/in/camila-azevedo-dados",
+    "github": "github.com/camila-azevedo-dados"
+  },
+  "summary": "Profissional com 4 anos de atuação em operações financeiras, em transição para Análise de Dados. Combina domínio de indicadores de negócio com formação prática em Python, SQL e modelagem em PostgreSQL.",
+  "skills": [
+    {
+      "category": "Dados & Programação",
+      "items": ["Python", "SQL", "PostgreSQL", "Docker", "Excel Avançado"]
+    },
+    {
+      "category": "Negócio",
+      "items": ["Conciliação Financeira", "KPIs Operacionais", "Comunicação com Stakeholders"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Painel de Inadimplência e Fluxo de Caixa",
+      "stack": "Python, SQL, PostgreSQL, Docker",
+      "url": "github.com/camila-azevedo-dados/fluxo-caixa-sql",
+      "year": "2026",
+      "highlights": [
+        "Estruturou pipeline em Python e PostgreSQL consolidando 120 mil registros mensais e reduzindo o fechamento semanal de 6 horas para 15 minutos."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Grupo Varejo Paulista",
+      "location": "São Paulo, SP",
+      "role": "Analista de Operações Financeiras",
+      "start_date": "2022-01",
+      "end_date": "2025-11",
+      "highlights": [
+        "Automatizou relatórios de conciliação usando SQL e planilhas estruturadas, eliminando 8 horas semanais de conferência manual.",
+        "Padronizou processos de auditoria interna com 100% de entrega dentro do prazo regulatório."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Instituto de Tecnologia Aplicada",
+      "degree": "Formação Intensiva em Ciência de Dados",
+      "location": "São Paulo, SP",
+      "start_date": "2025-02",
+      "end_date": "2026-06"
+    },
+    {
+      "institution": "Universidade Estadual de São Paulo",
+      "degree": "Bacharelado em Administração",
+      "location": "São Paulo, SP",
+      "start_date": "2017-02",
+      "end_date": "2020-12"
+    }
+  ]
+}

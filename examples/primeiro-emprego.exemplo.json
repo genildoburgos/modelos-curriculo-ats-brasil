@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "template": "primeiro-emprego",
+    "language": "pt-BR",
+    "target_role": "Estágio em Desenvolvimento de Software",
+    "target_keywords": ["Python", "SQL", "Git", "APIs REST"]
+  },
+  "basics": {
+    "name": "Lucas Ferreira Mendes",
+    "headline": "Estudante de Sistemas de Informação | Backend & Dados",
+    "location": "Garanhuns, PE",
+    "phone": "(87) 98888-0000",
+    "email": "lucas.mendes@exemplo.com.br",
+    "linkedin": "linkedin.com/in/lucas-mendes-dev",
+    "github": "github.com/lucas-mendes-dev"
+  },
+  "summary": "Estudante do 5º período de Sistemas de Informação em busca de estágio em desenvolvimento backend ou engenharia de dados. Experiência acadêmica com Python, bancos relacionais e controle de versão com Git.",
+  "skills": [
+    {
+      "category": "Linguagens & Dados",
+      "items": ["Python", "SQL", "PostgreSQL", "Git", "APIs REST"]
+    },
+    {
+      "category": "Ferramentas",
+      "items": ["Linux", "Docker", "Pytest"]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Projeto de Extensão Universitária",
+      "location": "Garanhuns, PE",
+      "role": "Monitor de Algoritmos e Estruturas de Dados",
+      "start_date": "2025-03",
+      "end_date": "Atual",
+      "tag": "Monitoria",
+      "highlights": [
+        "Atendeu 35 alunos semanalmente na resolução de listas em Python e SQL, reduzindo a taxa de reprovação da turma em 20%."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "API de Agendamento Acadêmico",
+      "stack": "Python, PostgreSQL, Docker",
+      "url": "github.com/lucas-mendes-dev/agenda-api",
+      "year": "2026",
+      "highlights": [
+        "Desenvolveu APIs REST com controle de conflitos de horário e testes automatizados em Pytest."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidade Federal do Agreste de Pernambuco (UFAPE)",
+      "degree": "Bacharelado em Sistemas de Informação",
+      "location": "Garanhuns, PE",
+      "start_date": "2024-02",
+      "end_date": "2028-12 (Previsão)"
+    }
+  ]
+}

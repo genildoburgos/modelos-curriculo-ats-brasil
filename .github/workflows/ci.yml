@@ -1,0 +1,32 @@
+name: CI — Testes e Validação ATS
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  test-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências de validação
+        run: pip install -r requirements.txt
+
+      - name: Rodar suíte de testes
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Validar exemplos oficiais
+        run: |
+          for file in examples/*.json; do
+            echo "Validando $file..."
+            python3 -m engine.cli validate "$file"
+          done
