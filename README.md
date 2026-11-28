@@ -93,6 +93,11 @@ Se preferir editar manualmente no Word ou Google Docs, use os modelos validados 
 │   └── render_md.py                # Gerador Markdown ATS-friendly
 ├── latex/
 │   └── cv-commands.tex             # Pacotes, layout Harvard e glyphtounicode
+├── web/                            # Interface web Next.js (100% standalone para Vercel)
+│   └── src/
+│       ├── app/                    # Páginas e Route Handlers (/api/import, /api/build)
+│       ├── components/wizard/      # Fluxo guiado, prévia ao vivo, modais IHC e FAQ
+│       └── lib/                    # Parser e geradores PDF/DOCX/MD em TypeScript
 ├── guides/                         # Guias baseados em discussões reais
 ├── skills/                         # Roteiros de revisão e adaptação de CV
 ├── templates/                      # Modelos Markdown para cópia rápida
@@ -101,12 +106,26 @@ Se preferir editar manualmente no Word ou Google Docs, use os modelos validados 
 
 ---
 
+## 🌐 Interface Web (Next.js)
+
+A pasta [`web/`](web/) entrega uma interface interativa em duas colunas no desktop (formulário sanfonado à esquerda e folha ao vivo à direita), com importação de PDF/Word, modal de revisão, estilos tradicionais/modernos e download direto sem cadastro:
+
+```bash
+cd web
+npm install
+npm run dev
+```
+
+Para publicar na **Vercel**, basta apontar o *Root Directory* do projeto para `web/` (zero configuração de Docker ou servidor separado).
+
+---
+
 ## 🗺️ Roadmap
 
 - [x] Motor Python local (`import`, `validate`, `build` em `.tex`/`.pdf`, `.docx` e `.md`)
 - [x] Motor LaTeX Padrão Harvard anonimizado com `glyphtounicode`
 - [x] Guias e skills baseados em auditorias reais da comunidade
-- [ ] Interface web interativa em 4 etapas (Next.js) + serviço Python na Vercel (`Dockerfile.vercel`)
+- [x] Interface web interativa (Next.js standalone pronta para Vercel)
 - [ ] Importação assistida de perfil no futuro (pós-MVP)
 
 ---

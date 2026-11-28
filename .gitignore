@@ -2,6 +2,11 @@ __pycache__/
 *.py[cod]
 .venv/
 dist/
+web/node_modules/
+web/.next/
+web/out/
+*.tsbuildinfo
+next-env.d.ts
 *.aux
 *.log
 *.out

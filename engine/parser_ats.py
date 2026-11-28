@@ -150,9 +150,9 @@ def _parse_experience(lines: list[str]) -> list[dict[str, Any]]:
             role_part = _PERIOD_RE.sub("", clean).strip(" |-–—")
             if current is None:
                 current = {
-                    "company": "Empresa não identificada",
+                    "company": "",
                     "location": "",
-                    "role": role_part or "Cargo",
+                    "role": role_part,
                     "start_date": start_d,
                     "end_date": end_d,
                     "highlights": [],
@@ -270,7 +270,7 @@ def parse_resume_text(text: str) -> dict[str, Any]:
     linkedin_m = _LINKEDIN_RE.search(header_blob)
     github_m = _GITHUB_RE.search(header_blob)
 
-    name = _clean_md(header_lines[0].lstrip("# ")) if header_lines else "Nome Completo"
+    name = _clean_md(header_lines[0].lstrip("# ")) if header_lines else ""
     headline = ""
     location = ""
     for hl in header_lines[1:]:
@@ -285,7 +285,7 @@ def parse_resume_text(text: str) -> dict[str, Any]:
 
     basics: dict[str, Any] = {
         "name": name,
-        "email": email_m.group(0) if email_m else "seuemail@exemplo.com",
+        "email": email_m.group(0) if email_m else "",
     }
     if headline:
         basics["headline"] = headline
@@ -299,11 +299,9 @@ def parse_resume_text(text: str) -> dict[str, Any]:
         basics["github"] = github_m.group(0)
 
     summary = " ".join(_clean_md(ln) for ln in sections.get("summary", []))
-    skills = _parse_skills(sections.get("skills", [])) or [{"category": "Geral", "items": ["A preencher"]}]
+    skills = _parse_skills(sections.get("skills", []))
     experience = _parse_experience(sections.get("experience", []))
-    education = _parse_education(sections.get("education", [])) or [
-        {"institution": "Instituição a preencher", "degree": "Formação a preencher"}
-    ]
+    education = _parse_education(sections.get("education", []))
 
     result: dict[str, Any] = {
         "meta": {"template": "harvard-1page", "language": "pt-BR"},
