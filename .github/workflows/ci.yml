@@ -50,5 +50,11 @@ jobs:
       - name: Instalar dependências
         run: npm ci
 
-      - name: Typecheck, Lint e Build Next.js
-        run: npm run typecheck && npm run lint && npm run build
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Build Next.js
+        run: npm run build
